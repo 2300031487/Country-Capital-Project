@@ -1,0 +1,1757 @@
+[
+  {
+    "id": 1,
+    "country": "Afghanistan",
+    "capital": "Kabul",
+    "currency": "Afghan afghani",
+    "currencyCode": "AFN",
+    "flag": "🇦🇫",
+    "alphabet": "A"
+  },
+  {
+    "id": 2,
+    "country": "Albania",
+    "capital": "Tirana",
+    "currency": "Albanian lek",
+    "currencyCode": "ALL",
+    "flag": "🇦🇱",
+    "alphabet": "A"
+  },
+  {
+    "id": 3,
+    "country": "Algeria",
+    "capital": "Algiers",
+    "currency": "Algerian dinar",
+    "currencyCode": "DZD",
+    "flag": "🇩🇿",
+    "alphabet": "A"
+  },
+  {
+    "id": 4,
+    "country": "Andorra",
+    "capital": "Andorra la Vella",
+    "currency": "Euro",
+    "currencyCode": "EUR",
+    "flag": "🇦🇩",
+    "alphabet": "A"
+  },
+  {
+    "id": 5,
+    "country": "Angola",
+    "capital": "Luanda",
+    "currency": "Angolan kwanza",
+    "currencyCode": "AOA",
+    "flag": "🇦🇴",
+    "alphabet": "A"
+  },
+  {
+    "id": 6,
+    "country": "Antigua and Barbuda",
+    "capital": "Saint John's",
+    "currency": "Eastern Caribbean dollar",
+    "currencyCode": "XCD",
+    "flag": "🇦🇬",
+    "alphabet": "A"
+  },
+  {
+    "id": 7,
+    "country": "Argentina",
+    "capital": "Buenos Aires",
+    "currency": "Argentine peso",
+    "currencyCode": "ARS",
+    "flag": "🇦🇷",
+    "alphabet": "A"
+  },
+  {
+    "id": 8,
+    "country": "Armenia",
+    "capital": "Yerevan",
+    "currency": "Armenian dram",
+    "currencyCode": "AMD",
+    "flag": "🇦🇲",
+    "alphabet": "A"
+  },
+  {
+    "id": 9,
+    "country": "Australia",
+    "capital": "Canberra",
+    "currency": "Australian dollar",
+    "currencyCode": "AUD",
+    "flag": "🇦🇺",
+    "alphabet": "A"
+  },
+  {
+    "id": 10,
+    "country": "Austria",
+    "capital": "Vienna",
+    "currency": "Euro",
+    "currencyCode": "EUR",
+    "flag": "🇦🇹",
+    "alphabet": "A"
+  },
+  {
+    "id": 11,
+    "country": "Azerbaijan",
+    "capital": "Baku",
+    "currency": "Azerbaijani manat",
+    "currencyCode": "AZN",
+    "flag": "🇦🇿",
+    "alphabet": "A"
+  },
+  {
+    "id": 12,
+    "country": "Bahamas",
+    "capital": "Nassau",
+    "currency": "Bahamian dollar",
+    "currencyCode": "BSD",
+    "flag": "🇧🇸",
+    "alphabet": "B"
+  },
+  {
+    "id": 13,
+    "country": "Bahrain",
+    "capital": "Manama",
+    "currency": "Bahraini dinar",
+    "currencyCode": "BHD",
+    "flag": "🇧🇭",
+    "alphabet": "B"
+  },
+  {
+    "id": 14,
+    "country": "Bangladesh",
+    "capital": "Dhaka",
+    "currency": "Bangladeshi taka",
+    "currencyCode": "BDT",
+    "flag": "🇧🇩",
+    "alphabet": "B"
+  },
+  {
+    "id": 15,
+    "country": "Barbados",
+    "capital": "Bridgetown",
+    "currency": "Barbadian dollar",
+    "currencyCode": "BBD",
+    "flag": "🇧🇧",
+    "alphabet": "B"
+  },
+  {
+    "id": 16,
+    "country": "Belarus",
+    "capital": "Minsk",
+    "currency": "Belarusian ruble",
+    "currencyCode": "BYN",
+    "flag": "🇧🇾",
+    "alphabet": "B"
+  },
+  {
+    "id": 17,
+    "country": "Belgium",
+    "capital": "Brussels",
+    "currency": "Euro",
+    "currencyCode": "EUR",
+    "flag": "🇧🇪",
+    "alphabet": "B"
+  },
+  {
+    "id": 18,
+    "country": "Belize",
+    "capital": "Belmopan",
+    "currency": "Belize dollar",
+    "currencyCode": "BZD",
+    "flag": "🇧🇿",
+    "alphabet": "B"
+  },
+  {
+    "id": 19,
+    "country": "Benin",
+    "capital": "Porto-Novo",
+    "currency": "West African CFA franc",
+    "currencyCode": "XOF",
+    "flag": "🇧🇯",
+    "alphabet": "B"
+  },
+  {
+    "id": 20,
+    "country": "Bhutan",
+    "capital": "Thimphu",
+    "currency": "Bhutanese ngultrum",
+    "currencyCode": "BTN",
+    "flag": "🇧🇹",
+    "alphabet": "B"
+  },
+  {
+    "id": 21,
+    "country": "Bolivia",
+    "capital": "Sucre",
+    "currency": "Bolivian boliviano",
+    "currencyCode": "BOB",
+    "flag": "🇧🇴",
+    "alphabet": "B"
+  },
+  {
+    "id": 22,
+    "country": "Bosnia and Herzegovina",
+    "capital": "Sarajevo",
+    "currency": "Bosnia and Herzegovina convertible mark",
+    "currencyCode": "BAM",
+    "flag": "🇧🇦",
+    "alphabet": "B"
+  },
+  {
+    "id": 23,
+    "country": "Botswana",
+    "capital": "Gaborone",
+    "currency": "Botswana pula",
+    "currencyCode": "BWP",
+    "flag": "🇧🇼",
+    "alphabet": "B"
+  },
+  {
+    "id": 24,
+    "country": "Brazil",
+    "capital": "Brasília",
+    "currency": "Brazilian real",
+    "currencyCode": "BRL",
+    "flag": "🇧🇷",
+    "alphabet": "B"
+  },
+  {
+    "id": 25,
+    "country": "Brunei",
+    "capital": "Bandar Seri Begawan",
+    "currency": "Brunei dollar",
+    "currencyCode": "BND",
+    "flag": "🇧🇳",
+    "alphabet": "B"
+  },
+  {
+    "id": 26,
+    "country": "Bulgaria",
+    "capital": "Sofia",
+    "currency": "Bulgarian lev",
+    "currencyCode": "BGN",
+    "flag": "🇧🇬",
+    "alphabet": "B"
+  },
+  {
+    "id": 27,
+    "country": "Burkina Faso",
+    "capital": "Ouagadougou",
+    "currency": "West African CFA franc",
+    "currencyCode": "XOF",
+    "flag": "🇧🇫",
+    "alphabet": "B"
+  },
+  {
+    "id": 28,
+    "country": "Burundi",
+    "capital": "Gitega",
+    "currency": "Burundian franc",
+    "currencyCode": "BIF",
+    "flag": "🇧🇮",
+    "alphabet": "B"
+  },
+  {
+    "id": 29,
+    "country": "Cambodia",
+    "capital": "Phnom Penh",
+    "currency": "Cambodian riel",
+    "currencyCode": "KHR",
+    "flag": "🇰🇭",
+    "alphabet": "C"
+  },
+  {
+    "id": 30,
+    "country": "Cameroon",
+    "capital": "Yaoundé",
+    "currency": "Central African CFA franc",
+    "currencyCode": "XAF",
+    "flag": "🇨🇲",
+    "alphabet": "C"
+  },
+  {
+    "id": 31,
+    "country": "Canada",
+    "capital": "Ottawa",
+    "currency": "Canadian dollar",
+    "currencyCode": "CAD",
+    "flag": "🇨🇦",
+    "alphabet": "C"
+  },
+  {
+    "id": 32,
+    "country": "Cape Verde",
+    "capital": "Praia",
+    "currency": "Cape Verdean escudo",
+    "currencyCode": "CVE",
+    "flag": "🇨🇻",
+    "alphabet": "C"
+  },
+  {
+    "id": 33,
+    "country": "Central African Republic",
+    "capital": "Bangui",
+    "currency": "Central African CFA franc",
+    "currencyCode": "XAF",
+    "flag": "🇨🇫",
+    "alphabet": "C"
+  },
+  {
+    "id": 34,
+    "country": "Chad",
+    "capital": "N'Djamena",
+    "currency": "Central African CFA franc",
+    "currencyCode": "XAF",
+    "flag": "🇹🇩",
+    "alphabet": "C"
+  },
+  {
+    "id": 35,
+    "country": "Chile",
+    "capital": "Santiago",
+    "currency": "Chilean peso",
+    "currencyCode": "CLP",
+    "flag": "🇨🇱",
+    "alphabet": "C"
+  },
+  {
+    "id": 36,
+    "country": "China",
+    "capital": "Beijing",
+    "currency": "Chinese yuan",
+    "currencyCode": "CNY",
+    "flag": "🇨🇳",
+    "alphabet": "C"
+  },
+  {
+    "id": 37,
+    "country": "Colombia",
+    "capital": "Bogotá",
+    "currency": "Colombian peso",
+    "currencyCode": "COP",
+    "flag": "🇨🇴",
+    "alphabet": "C"
+  },
+  {
+    "id": 38,
+    "country": "Comoros",
+    "capital": "Moroni",
+    "currency": "Comorian franc",
+    "currencyCode": "KMF",
+    "flag": "🇰🇲",
+    "alphabet": "C"
+  },
+  {
+    "id": 39,
+    "country": "Congo",
+    "capital": "Brazzaville",
+    "currency": "Central African CFA franc",
+    "currencyCode": "XAF",
+    "flag": "🇨🇬",
+    "alphabet": "C"
+  },
+  {
+    "id": 40,
+    "country": "Costa Rica",
+    "capital": "San José",
+    "currency": "Costa Rican colón",
+    "currencyCode": "CRC",
+    "flag": "🇨🇷",
+    "alphabet": "C"
+  },
+  {
+    "id": 41,
+    "country": "Croatia",
+    "capital": "Zagreb",
+    "currency": "Euro",
+    "currencyCode": "EUR",
+    "flag": "🇭🇷",
+    "alphabet": "C"
+  },
+  {
+    "id": 42,
+    "country": "Cuba",
+    "capital": "Havana",
+    "currency": "Cuban convertible peso",
+    "currencyCode": "CUC",
+    "flag": "🇨🇺",
+    "alphabet": "C"
+  },
+  {
+    "id": 43,
+    "country": "Cyprus",
+    "capital": "Nicosia",
+    "currency": "Euro",
+    "currencyCode": "EUR",
+    "flag": "🇨🇾",
+    "alphabet": "C"
+  },
+  {
+    "id": 44,
+    "country": "Czechia",
+    "capital": "Prague",
+    "currency": "Czech koruna",
+    "currencyCode": "CZK",
+    "flag": "🇨🇿",
+    "alphabet": "C"
+  },
+  {
+    "id": 45,
+    "country": "Denmark",
+    "capital": "Copenhagen",
+    "currency": "Danish krone",
+    "currencyCode": "DKK",
+    "flag": "🇩🇰",
+    "alphabet": "D"
+  },
+  {
+    "id": 46,
+    "country": "Djibouti",
+    "capital": "Djibouti",
+    "currency": "Djiboutian franc",
+    "currencyCode": "DJF",
+    "flag": "🇩🇯",
+    "alphabet": "D"
+  },
+  {
+    "id": 47,
+    "country": "Dominica",
+    "capital": "Roseau",
+    "currency": "Eastern Caribbean dollar",
+    "currencyCode": "XCD",
+    "flag": "🇩🇲",
+    "alphabet": "D"
+  },
+  {
+    "id": 48,
+    "country": "Dominican Republic",
+    "capital": "Santo Domingo",
+    "currency": "Dominican peso",
+    "currencyCode": "DOP",
+    "flag": "🇩🇴",
+    "alphabet": "D"
+  },
+  {
+    "id": 49,
+    "country": "DR Congo",
+    "capital": "Kinshasa",
+    "currency": "Congolese franc",
+    "currencyCode": "CDF",
+    "flag": "🇨🇩",
+    "alphabet": "D"
+  },
+  {
+    "id": 50,
+    "country": "Ecuador",
+    "capital": "Quito",
+    "currency": "United States dollar",
+    "currencyCode": "USD",
+    "flag": "🇪🇨",
+    "alphabet": "E"
+  },
+  {
+    "id": 51,
+    "country": "Egypt",
+    "capital": "Cairo",
+    "currency": "Egyptian pound",
+    "currencyCode": "EGP",
+    "flag": "🇪🇬",
+    "alphabet": "E"
+  },
+  {
+    "id": 52,
+    "country": "El Salvador",
+    "capital": "San Salvador",
+    "currency": "United States dollar",
+    "currencyCode": "USD",
+    "flag": "🇸🇻",
+    "alphabet": "E"
+  },
+  {
+    "id": 53,
+    "country": "Equatorial Guinea",
+    "capital": "Malabo",
+    "currency": "Central African CFA franc",
+    "currencyCode": "XAF",
+    "flag": "🇬🇶",
+    "alphabet": "E"
+  },
+  {
+    "id": 54,
+    "country": "Eritrea",
+    "capital": "Asmara",
+    "currency": "Eritrean nakfa",
+    "currencyCode": "ERN",
+    "flag": "🇪🇷",
+    "alphabet": "E"
+  },
+  {
+    "id": 55,
+    "country": "Estonia",
+    "capital": "Tallinn",
+    "currency": "Euro",
+    "currencyCode": "EUR",
+    "flag": "🇪🇪",
+    "alphabet": "E"
+  },
+  {
+    "id": 56,
+    "country": "Eswatini",
+    "capital": "Lobamba",
+    "currency": "Swazi lilangeni",
+    "currencyCode": "SZL",
+    "flag": "🇸🇿",
+    "alphabet": "E"
+  },
+  {
+    "id": 57,
+    "country": "Ethiopia",
+    "capital": "Addis Ababa",
+    "currency": "Ethiopian birr",
+    "currencyCode": "ETB",
+    "flag": "🇪🇹",
+    "alphabet": "E"
+  },
+  {
+    "id": 58,
+    "country": "Fiji",
+    "capital": "Suva",
+    "currency": "Fijian dollar",
+    "currencyCode": "FJD",
+    "flag": "🇫🇯",
+    "alphabet": "F"
+  },
+  {
+    "id": 59,
+    "country": "Finland",
+    "capital": "Helsinki",
+    "currency": "Euro",
+    "currencyCode": "EUR",
+    "flag": "🇫🇮",
+    "alphabet": "F"
+  },
+  {
+    "id": 60,
+    "country": "France",
+    "capital": "Paris",
+    "currency": "Euro",
+    "currencyCode": "EUR",
+    "flag": "🇫🇷",
+    "alphabet": "F"
+  },
+  {
+    "id": 61,
+    "country": "Gabon",
+    "capital": "Libreville",
+    "currency": "Central African CFA franc",
+    "currencyCode": "XAF",
+    "flag": "🇬🇦",
+    "alphabet": "G"
+  },
+  {
+    "id": 62,
+    "country": "Gambia",
+    "capital": "Banjul",
+    "currency": "dalasi",
+    "currencyCode": "GMD",
+    "flag": "🇬🇲",
+    "alphabet": "G"
+  },
+  {
+    "id": 63,
+    "country": "Georgia",
+    "capital": "Tbilisi",
+    "currency": "lari",
+    "currencyCode": "GEL",
+    "flag": "🇬🇪",
+    "alphabet": "G"
+  },
+  {
+    "id": 64,
+    "country": "Germany",
+    "capital": "Berlin",
+    "currency": "Euro",
+    "currencyCode": "EUR",
+    "flag": "🇩🇪",
+    "alphabet": "G"
+  },
+  {
+    "id": 65,
+    "country": "Ghana",
+    "capital": "Accra",
+    "currency": "Ghanaian cedi",
+    "currencyCode": "GHS",
+    "flag": "🇬🇭",
+    "alphabet": "G"
+  },
+  {
+    "id": 66,
+    "country": "Greece",
+    "capital": "Athens",
+    "currency": "Euro",
+    "currencyCode": "EUR",
+    "flag": "🇬🇷",
+    "alphabet": "G"
+  },
+  {
+    "id": 67,
+    "country": "Grenada",
+    "capital": "St. George's",
+    "currency": "Eastern Caribbean dollar",
+    "currencyCode": "XCD",
+    "flag": "🇬🇩",
+    "alphabet": "G"
+  },
+  {
+    "id": 68,
+    "country": "Guatemala",
+    "capital": "Guatemala City",
+    "currency": "Guatemalan quetzal",
+    "currencyCode": "GTQ",
+    "flag": "🇬🇹",
+    "alphabet": "G"
+  },
+  {
+    "id": 69,
+    "country": "Guinea",
+    "capital": "Conakry",
+    "currency": "Guinean franc",
+    "currencyCode": "GNF",
+    "flag": "🇬🇳",
+    "alphabet": "G"
+  },
+  {
+    "id": 70,
+    "country": "Guinea-Bissau",
+    "capital": "Bissau",
+    "currency": "West African CFA franc",
+    "currencyCode": "XOF",
+    "flag": "🇬🇼",
+    "alphabet": "G"
+  },
+  {
+    "id": 71,
+    "country": "Guyana",
+    "capital": "Georgetown",
+    "currency": "Guyanese dollar",
+    "currencyCode": "GYD",
+    "flag": "🇬🇾",
+    "alphabet": "G"
+  },
+  {
+    "id": 72,
+    "country": "Haiti",
+    "capital": "Port-au-Prince",
+    "currency": "Haitian gourde",
+    "currencyCode": "HTG",
+    "flag": "🇭🇹",
+    "alphabet": "H"
+  },
+  {
+    "id": 73,
+    "country": "Honduras",
+    "capital": "Tegucigalpa",
+    "currency": "Honduran lempira",
+    "currencyCode": "HNL",
+    "flag": "🇭🇳",
+    "alphabet": "H"
+  },
+  {
+    "id": 74,
+    "country": "Hungary",
+    "capital": "Budapest",
+    "currency": "Hungarian forint",
+    "currencyCode": "HUF",
+    "flag": "🇭🇺",
+    "alphabet": "H"
+  },
+  {
+    "id": 75,
+    "country": "Iceland",
+    "capital": "Reykjavik",
+    "currency": "Icelandic króna",
+    "currencyCode": "ISK",
+    "flag": "🇮🇸",
+    "alphabet": "I"
+  },
+  {
+    "id": 76,
+    "country": "India",
+    "capital": "New Delhi",
+    "currency": "Indian rupee",
+    "currencyCode": "INR",
+    "flag": "🇮🇳",
+    "alphabet": "I"
+  },
+  {
+    "id": 77,
+    "country": "Indonesia",
+    "capital": "Jakarta",
+    "currency": "Indonesian rupiah",
+    "currencyCode": "IDR",
+    "flag": "🇮🇩",
+    "alphabet": "I"
+  },
+  {
+    "id": 78,
+    "country": "Iran",
+    "capital": "Tehran",
+    "currency": "Iranian rial",
+    "currencyCode": "IRR",
+    "flag": "🇮🇷",
+    "alphabet": "I"
+  },
+  {
+    "id": 79,
+    "country": "Iraq",
+    "capital": "Baghdad",
+    "currency": "Iraqi dinar",
+    "currencyCode": "IQD",
+    "flag": "🇮🇶",
+    "alphabet": "I"
+  },
+  {
+    "id": 80,
+    "country": "Ireland",
+    "capital": "Dublin",
+    "currency": "Euro",
+    "currencyCode": "EUR",
+    "flag": "🇮🇪",
+    "alphabet": "I"
+  },
+  {
+    "id": 81,
+    "country": "Israel",
+    "capital": "Jerusalem",
+    "currency": "Israeli new shekel",
+    "currencyCode": "ILS",
+    "flag": "🇮🇱",
+    "alphabet": "I"
+  },
+  {
+    "id": 82,
+    "country": "Italy",
+    "capital": "Rome",
+    "currency": "Euro",
+    "currencyCode": "EUR",
+    "flag": "🇮🇹",
+    "alphabet": "I"
+  },
+  {
+    "id": 83,
+    "country": "Ivory Coast",
+    "capital": "Yamoussoukro",
+    "currency": "West African CFA franc",
+    "currencyCode": "XOF",
+    "flag": "🇨🇮",
+    "alphabet": "I"
+  },
+  {
+    "id": 84,
+    "country": "Jamaica",
+    "capital": "Kingston",
+    "currency": "Jamaican dollar",
+    "currencyCode": "JMD",
+    "flag": "🇯🇲",
+    "alphabet": "J"
+  },
+  {
+    "id": 85,
+    "country": "Japan",
+    "capital": "Tokyo",
+    "currency": "Japanese yen",
+    "currencyCode": "JPY",
+    "flag": "🇯🇵",
+    "alphabet": "J"
+  },
+  {
+    "id": 86,
+    "country": "Jordan",
+    "capital": "Amman",
+    "currency": "Jordanian dinar",
+    "currencyCode": "JOD",
+    "flag": "🇯🇴",
+    "alphabet": "J"
+  },
+  {
+    "id": 87,
+    "country": "Kazakhstan",
+    "capital": "Astana",
+    "currency": "Kazakhstani tenge",
+    "currencyCode": "KZT",
+    "flag": "🇰🇿",
+    "alphabet": "K"
+  },
+  {
+    "id": 88,
+    "country": "Kenya",
+    "capital": "Nairobi",
+    "currency": "Kenyan shilling",
+    "currencyCode": "KES",
+    "flag": "🇰🇪",
+    "alphabet": "K"
+  },
+  {
+    "id": 89,
+    "country": "Kiribati",
+    "capital": "South Tarawa",
+    "currency": "Australian dollar",
+    "currencyCode": "AUD",
+    "flag": "🇰🇮",
+    "alphabet": "K"
+  },
+  {
+    "id": 90,
+    "country": "Kuwait",
+    "capital": "Kuwait City",
+    "currency": "Kuwaiti dinar",
+    "currencyCode": "KWD",
+    "flag": "🇰🇼",
+    "alphabet": "K"
+  },
+  {
+    "id": 91,
+    "country": "Kyrgyzstan",
+    "capital": "Bishkek",
+    "currency": "Kyrgyzstani som",
+    "currencyCode": "KGS",
+    "flag": "🇰🇬",
+    "alphabet": "K"
+  },
+  {
+    "id": 92,
+    "country": "Laos",
+    "capital": "Vientiane",
+    "currency": "Lao kip",
+    "currencyCode": "LAK",
+    "flag": "🇱🇦",
+    "alphabet": "L"
+  },
+  {
+    "id": 93,
+    "country": "Latvia",
+    "capital": "Riga",
+    "currency": "Euro",
+    "currencyCode": "EUR",
+    "flag": "🇱🇻",
+    "alphabet": "L"
+  },
+  {
+    "id": 94,
+    "country": "Lebanon",
+    "capital": "Beirut",
+    "currency": "Lebanese pound",
+    "currencyCode": "LBP",
+    "flag": "🇱🇧",
+    "alphabet": "L"
+  },
+  {
+    "id": 95,
+    "country": "Lesotho",
+    "capital": "Maseru",
+    "currency": "Lesotho loti",
+    "currencyCode": "LSL",
+    "flag": "🇱🇸",
+    "alphabet": "L"
+  },
+  {
+    "id": 96,
+    "country": "Liberia",
+    "capital": "Monrovia",
+    "currency": "Liberian dollar",
+    "currencyCode": "LRD",
+    "flag": "🇱🇷",
+    "alphabet": "L"
+  },
+  {
+    "id": 97,
+    "country": "Libya",
+    "capital": "Tripoli",
+    "currency": "Libyan dinar",
+    "currencyCode": "LYD",
+    "flag": "🇱🇾",
+    "alphabet": "L"
+  },
+  {
+    "id": 98,
+    "country": "Liechtenstein",
+    "capital": "Vaduz",
+    "currency": "Swiss franc",
+    "currencyCode": "CHF",
+    "flag": "🇱🇮",
+    "alphabet": "L"
+  },
+  {
+    "id": 99,
+    "country": "Lithuania",
+    "capital": "Vilnius",
+    "currency": "Euro",
+    "currencyCode": "EUR",
+    "flag": "🇱🇹",
+    "alphabet": "L"
+  },
+  {
+    "id": 100,
+    "country": "Luxembourg",
+    "capital": "Luxembourg",
+    "currency": "Euro",
+    "currencyCode": "EUR",
+    "flag": "🇱🇺",
+    "alphabet": "L"
+  },
+  {
+    "id": 101,
+    "country": "Madagascar",
+    "capital": "Antananarivo",
+    "currency": "Malagasy ariary",
+    "currencyCode": "MGA",
+    "flag": "🇲🇬",
+    "alphabet": "M"
+  },
+  {
+    "id": 102,
+    "country": "Malawi",
+    "capital": "Lilongwe",
+    "currency": "Malawian kwacha",
+    "currencyCode": "MWK",
+    "flag": "🇲🇼",
+    "alphabet": "M"
+  },
+  {
+    "id": 103,
+    "country": "Malaysia",
+    "capital": "Kuala Lumpur",
+    "currency": "Malaysian ringgit",
+    "currencyCode": "MYR",
+    "flag": "🇲🇾",
+    "alphabet": "M"
+  },
+  {
+    "id": 104,
+    "country": "Maldives",
+    "capital": "Malé",
+    "currency": "Maldivian rufiyaa",
+    "currencyCode": "MVR",
+    "flag": "🇲🇻",
+    "alphabet": "M"
+  },
+  {
+    "id": 105,
+    "country": "Mali",
+    "capital": "Bamako",
+    "currency": "West African CFA franc",
+    "currencyCode": "XOF",
+    "flag": "🇲🇱",
+    "alphabet": "M"
+  },
+  {
+    "id": 106,
+    "country": "Malta",
+    "capital": "Valletta",
+    "currency": "Euro",
+    "currencyCode": "EUR",
+    "flag": "🇲🇹",
+    "alphabet": "M"
+  },
+  {
+    "id": 107,
+    "country": "Marshall Islands",
+    "capital": "Majuro",
+    "currency": "United States dollar",
+    "currencyCode": "USD",
+    "flag": "🇲🇭",
+    "alphabet": "M"
+  },
+  {
+    "id": 108,
+    "country": "Mauritania",
+    "capital": "Nouakchott",
+    "currency": "Mauritanian ouguiya",
+    "currencyCode": "MRU",
+    "flag": "🇲🇷",
+    "alphabet": "M"
+  },
+  {
+    "id": 109,
+    "country": "Mauritius",
+    "capital": "Port Louis",
+    "currency": "Mauritian rupee",
+    "currencyCode": "MUR",
+    "flag": "🇲🇺",
+    "alphabet": "M"
+  },
+  {
+    "id": 110,
+    "country": "Mexico",
+    "capital": "Mexico City",
+    "currency": "Mexican peso",
+    "currencyCode": "MXN",
+    "flag": "🇲🇽",
+    "alphabet": "M"
+  },
+  {
+    "id": 111,
+    "country": "Micronesia",
+    "capital": "Palikir",
+    "currency": "United States Dollar",
+    "currencyCode": "USD",
+    "flag": "🇫🇲",
+    "alphabet": "M"
+  },
+  {
+    "id": 112,
+    "country": "Moldova",
+    "capital": "Chișinău",
+    "currency": "Moldovan leu",
+    "currencyCode": "MDL",
+    "flag": "🇲🇩",
+    "alphabet": "M"
+  },
+  {
+    "id": 113,
+    "country": "Monaco",
+    "capital": "Monaco",
+    "currency": "Euro",
+    "currencyCode": "EUR",
+    "flag": "🇲🇨",
+    "alphabet": "M"
+  },
+  {
+    "id": 114,
+    "country": "Mongolia",
+    "capital": "Ulan Bator",
+    "currency": "Mongolian tögrög",
+    "currencyCode": "MNT",
+    "flag": "🇲🇳",
+    "alphabet": "M"
+  },
+  {
+    "id": 115,
+    "country": "Montenegro",
+    "capital": "Podgorica",
+    "currency": "Euro",
+    "currencyCode": "EUR",
+    "flag": "🇲🇪",
+    "alphabet": "M"
+  },
+  {
+    "id": 116,
+    "country": "Morocco",
+    "capital": "Rabat",
+    "currency": "Moroccan dirham",
+    "currencyCode": "MAD",
+    "flag": "🇲🇦",
+    "alphabet": "M"
+  },
+  {
+    "id": 117,
+    "country": "Mozambique",
+    "capital": "Maputo",
+    "currency": "Mozambican metical",
+    "currencyCode": "MZN",
+    "flag": "🇲🇿",
+    "alphabet": "M"
+  },
+  {
+    "id": 118,
+    "country": "Myanmar",
+    "capital": "Naypyidaw",
+    "currency": "Burmese kyat",
+    "currencyCode": "MMK",
+    "flag": "🇲🇲",
+    "alphabet": "M"
+  },
+  {
+    "id": 119,
+    "country": "Namibia",
+    "capital": "Windhoek",
+    "currency": "Namibian dollar",
+    "currencyCode": "NAD",
+    "flag": "🇳🇦",
+    "alphabet": "N"
+  },
+  {
+    "id": 120,
+    "country": "Nauru",
+    "capital": "Yaren",
+    "currency": "Australian dollar",
+    "currencyCode": "AUD",
+    "flag": "🇳🇷",
+    "alphabet": "N"
+  },
+  {
+    "id": 121,
+    "country": "Nepal",
+    "capital": "Kathmandu",
+    "currency": "Nepalese rupee",
+    "currencyCode": "NPR",
+    "flag": "🇳🇵",
+    "alphabet": "N"
+  },
+  {
+    "id": 122,
+    "country": "Netherlands",
+    "capital": "Amsterdam",
+    "currency": "Euro",
+    "currencyCode": "EUR",
+    "flag": "🇳🇱",
+    "alphabet": "N"
+  },
+  {
+    "id": 123,
+    "country": "New Zealand",
+    "capital": "Wellington",
+    "currency": "New Zealand dollar",
+    "currencyCode": "NZD",
+    "flag": "🇳🇿",
+    "alphabet": "N"
+  },
+  {
+    "id": 124,
+    "country": "Nicaragua",
+    "capital": "Managua",
+    "currency": "Nicaraguan córdoba",
+    "currencyCode": "NIO",
+    "flag": "🇳🇮",
+    "alphabet": "N"
+  },
+  {
+    "id": 125,
+    "country": "Niger",
+    "capital": "Niamey",
+    "currency": "West African CFA franc",
+    "currencyCode": "XOF",
+    "flag": "🇳🇪",
+    "alphabet": "N"
+  },
+  {
+    "id": 126,
+    "country": "Nigeria",
+    "capital": "Abuja",
+    "currency": "Nigerian naira",
+    "currencyCode": "NGN",
+    "flag": "🇳🇬",
+    "alphabet": "N"
+  },
+  {
+    "id": 127,
+    "country": "North Korea",
+    "capital": "Pyongyang",
+    "currency": "North Korean won",
+    "currencyCode": "KPW",
+    "flag": "🇰🇵",
+    "alphabet": "N"
+  },
+  {
+    "id": 128,
+    "country": "North Macedonia",
+    "capital": "Skopje",
+    "currency": "denar",
+    "currencyCode": "MKD",
+    "flag": "🇲🇰",
+    "alphabet": "N"
+  },
+  {
+    "id": 129,
+    "country": "Norway",
+    "capital": "Oslo",
+    "currency": "Norwegian krone",
+    "currencyCode": "NOK",
+    "flag": "🇳🇴",
+    "alphabet": "N"
+  },
+  {
+    "id": 130,
+    "country": "Oman",
+    "capital": "Muscat",
+    "currency": "Omani rial",
+    "currencyCode": "OMR",
+    "flag": "🇴🇲",
+    "alphabet": "O"
+  },
+  {
+    "id": 131,
+    "country": "Pakistan",
+    "capital": "Islamabad",
+    "currency": "Pakistani rupee",
+    "currencyCode": "PKR",
+    "flag": "🇵🇰",
+    "alphabet": "P"
+  },
+  {
+    "id": 132,
+    "country": "Palau",
+    "capital": "Ngerulmud",
+    "currency": "United States dollar",
+    "currencyCode": "USD",
+    "flag": "🇵🇼",
+    "alphabet": "P"
+  },
+  {
+    "id": 133,
+    "country": "Palestine",
+    "capital": "Ramallah",
+    "currency": "Egyptian pound",
+    "currencyCode": "EGP",
+    "flag": "🇵🇸",
+    "alphabet": "P"
+  },
+  {
+    "id": 134,
+    "country": "Panama",
+    "capital": "Panama City",
+    "currency": "Panamanian balboa",
+    "currencyCode": "PAB",
+    "flag": "🇵🇦",
+    "alphabet": "P"
+  },
+  {
+    "id": 135,
+    "country": "Papua New Guinea",
+    "capital": "Port Moresby",
+    "currency": "Papua New Guinean kina",
+    "currencyCode": "PGK",
+    "flag": "🇵🇬",
+    "alphabet": "P"
+  },
+  {
+    "id": 136,
+    "country": "Paraguay",
+    "capital": "Asunción",
+    "currency": "Paraguayan guaraní",
+    "currencyCode": "PYG",
+    "flag": "🇵🇾",
+    "alphabet": "P"
+  },
+  {
+    "id": 137,
+    "country": "Peru",
+    "capital": "Lima",
+    "currency": "Peruvian sol",
+    "currencyCode": "PEN",
+    "flag": "🇵🇪",
+    "alphabet": "P"
+  },
+  {
+    "id": 138,
+    "country": "Philippines",
+    "capital": "Manila",
+    "currency": "Philippine peso",
+    "currencyCode": "PHP",
+    "flag": "🇵🇭",
+    "alphabet": "P"
+  },
+  {
+    "id": 139,
+    "country": "Poland",
+    "capital": "Warsaw",
+    "currency": "Polish złoty",
+    "currencyCode": "PLN",
+    "flag": "🇵🇱",
+    "alphabet": "P"
+  },
+  {
+    "id": 140,
+    "country": "Portugal",
+    "capital": "Lisbon",
+    "currency": "Euro",
+    "currencyCode": "EUR",
+    "flag": "🇵🇹",
+    "alphabet": "P"
+  },
+  {
+    "id": 141,
+    "country": "Qatar",
+    "capital": "Doha",
+    "currency": "Qatari riyal",
+    "currencyCode": "QAR",
+    "flag": "🇶🇦",
+    "alphabet": "Q"
+  },
+  {
+    "id": 142,
+    "country": "Romania",
+    "capital": "Bucharest",
+    "currency": "Romanian leu",
+    "currencyCode": "RON",
+    "flag": "🇷🇴",
+    "alphabet": "R"
+  },
+  {
+    "id": 143,
+    "country": "Russia",
+    "capital": "Moscow",
+    "currency": "Russian ruble",
+    "currencyCode": "RUB",
+    "flag": "🇷🇺",
+    "alphabet": "R"
+  },
+  {
+    "id": 144,
+    "country": "Rwanda",
+    "capital": "Kigali",
+    "currency": "Rwandan franc",
+    "currencyCode": "RWF",
+    "flag": "🇷🇼",
+    "alphabet": "R"
+  },
+  {
+    "id": 145,
+    "country": "Saint Kitts and Nevis",
+    "capital": "Basseterre",
+    "currency": "Eastern Caribbean dollar",
+    "currencyCode": "XCD",
+    "flag": "🇰🇳",
+    "alphabet": "S"
+  },
+  {
+    "id": 146,
+    "country": "Saint Lucia",
+    "capital": "Castries",
+    "currency": "Eastern Caribbean dollar",
+    "currencyCode": "XCD",
+    "flag": "🇱🇨",
+    "alphabet": "S"
+  },
+  {
+    "id": 147,
+    "country": "Saint Vincent and the Grenadines",
+    "capital": "Kingstown",
+    "currency": "Eastern Caribbean dollar",
+    "currencyCode": "XCD",
+    "flag": "🇻🇨",
+    "alphabet": "S"
+  },
+  {
+    "id": 148,
+    "country": "Samoa",
+    "capital": "Apia",
+    "currency": "Samoan tālā",
+    "currencyCode": "WST",
+    "flag": "🇼🇸",
+    "alphabet": "S"
+  },
+  {
+    "id": 149,
+    "country": "San Marino",
+    "capital": "City of San Marino",
+    "currency": "Euro",
+    "currencyCode": "EUR",
+    "flag": "🇸🇲",
+    "alphabet": "S"
+  },
+  {
+    "id": 150,
+    "country": "Saudi Arabia",
+    "capital": "Riyadh",
+    "currency": "Saudi riyal",
+    "currencyCode": "SAR",
+    "flag": "🇸🇦",
+    "alphabet": "S"
+  },
+  {
+    "id": 151,
+    "country": "Senegal",
+    "capital": "Dakar",
+    "currency": "West African CFA franc",
+    "currencyCode": "XOF",
+    "flag": "🇸🇳",
+    "alphabet": "S"
+  },
+  {
+    "id": 152,
+    "country": "Serbia",
+    "capital": "Belgrade",
+    "currency": "Serbian dinar",
+    "currencyCode": "RSD",
+    "flag": "🇷🇸",
+    "alphabet": "S"
+  },
+  {
+    "id": 153,
+    "country": "Seychelles",
+    "capital": "Victoria",
+    "currency": "Seychellois rupee",
+    "currencyCode": "SCR",
+    "flag": "🇸🇨",
+    "alphabet": "S"
+  },
+  {
+    "id": 154,
+    "country": "Sierra Leone",
+    "capital": "Freetown",
+    "currency": "Sierra Leonean leone",
+    "currencyCode": "SLL",
+    "flag": "🇸🇱",
+    "alphabet": "S"
+  },
+  {
+    "id": 155,
+    "country": "Singapore",
+    "capital": "Singapore",
+    "currency": "Singapore dollar",
+    "currencyCode": "SGD",
+    "flag": "🇸🇬",
+    "alphabet": "S"
+  },
+  {
+    "id": 156,
+    "country": "Slovakia",
+    "capital": "Bratislava",
+    "currency": "Euro",
+    "currencyCode": "EUR",
+    "flag": "🇸🇰",
+    "alphabet": "S"
+  },
+  {
+    "id": 157,
+    "country": "Slovenia",
+    "capital": "Ljubljana",
+    "currency": "Euro",
+    "currencyCode": "EUR",
+    "flag": "🇸🇮",
+    "alphabet": "S"
+  },
+  {
+    "id": 158,
+    "country": "Solomon Islands",
+    "capital": "Honiara",
+    "currency": "Solomon Islands dollar",
+    "currencyCode": "SBD",
+    "flag": "🇸🇧",
+    "alphabet": "S"
+  },
+  {
+    "id": 159,
+    "country": "Somalia",
+    "capital": "Mogadishu",
+    "currency": "Somali shilling",
+    "currencyCode": "SOS",
+    "flag": "🇸🇴",
+    "alphabet": "S"
+  },
+  {
+    "id": 160,
+    "country": "South Africa",
+    "capital": "Pretoria",
+    "currency": "South African rand",
+    "currencyCode": "ZAR",
+    "flag": "🇿🇦",
+    "alphabet": "S"
+  },
+  {
+    "id": 161,
+    "country": "South Korea",
+    "capital": "Seoul",
+    "currency": "South Korean won",
+    "currencyCode": "KRW",
+    "flag": "🇰🇷",
+    "alphabet": "S"
+  },
+  {
+    "id": 162,
+    "country": "South Sudan",
+    "capital": "Juba",
+    "currency": "South Sudanese pound",
+    "currencyCode": "SSP",
+    "flag": "🇸🇸",
+    "alphabet": "S"
+  },
+  {
+    "id": 163,
+    "country": "Spain",
+    "capital": "Madrid",
+    "currency": "Euro",
+    "currencyCode": "EUR",
+    "flag": "🇪🇸",
+    "alphabet": "S"
+  },
+  {
+    "id": 164,
+    "country": "Sri Lanka",
+    "capital": "Colombo",
+    "currency": "Sri Lankan rupee",
+    "currencyCode": "LKR",
+    "flag": "🇱🇰",
+    "alphabet": "S"
+  },
+  {
+    "id": 165,
+    "country": "Sudan",
+    "capital": "Khartoum",
+    "currency": "Sudanese pound",
+    "currencyCode": "SDG",
+    "flag": "🇸🇩",
+    "alphabet": "S"
+  },
+  {
+    "id": 166,
+    "country": "Suriname",
+    "capital": "Paramaribo",
+    "currency": "Surinamese dollar",
+    "currencyCode": "SRD",
+    "flag": "🇸🇷",
+    "alphabet": "S"
+  },
+  {
+    "id": 167,
+    "country": "Sweden",
+    "capital": "Stockholm",
+    "currency": "Swedish krona",
+    "currencyCode": "SEK",
+    "flag": "🇸🇪",
+    "alphabet": "S"
+  },
+  {
+    "id": 168,
+    "country": "Switzerland",
+    "capital": "Bern",
+    "currency": "Swiss franc",
+    "currencyCode": "CHF",
+    "flag": "🇨🇭",
+    "alphabet": "S"
+  },
+  {
+    "id": 169,
+    "country": "Syria",
+    "capital": "Damascus",
+    "currency": "Syrian pound",
+    "currencyCode": "SYP",
+    "flag": "🇸🇾",
+    "alphabet": "S"
+  },
+  {
+    "id": 170,
+    "country": "São Tomé and Príncipe",
+    "capital": "São Tomé",
+    "currency": "São Tomé and Príncipe dobra",
+    "currencyCode": "STN",
+    "flag": "🇸🇹",
+    "alphabet": "S"
+  },
+  {
+    "id": 171,
+    "country": "Tajikistan",
+    "capital": "Dushanbe",
+    "currency": "Tajikistani somoni",
+    "currencyCode": "TJS",
+    "flag": "🇹🇯",
+    "alphabet": "T"
+  },
+  {
+    "id": 172,
+    "country": "Tanzania",
+    "capital": "Dodoma",
+    "currency": "Tanzanian shilling",
+    "currencyCode": "TZS",
+    "flag": "🇹🇿",
+    "alphabet": "T"
+  },
+  {
+    "id": 173,
+    "country": "Thailand",
+    "capital": "Bangkok",
+    "currency": "Thai baht",
+    "currencyCode": "THB",
+    "flag": "🇹🇭",
+    "alphabet": "T"
+  },
+  {
+    "id": 174,
+    "country": "Timor-Leste",
+    "capital": "Dili",
+    "currency": "United States dollar",
+    "currencyCode": "USD",
+    "flag": "🇹🇱",
+    "alphabet": "T"
+  },
+  {
+    "id": 175,
+    "country": "Togo",
+    "capital": "Lomé",
+    "currency": "West African CFA franc",
+    "currencyCode": "XOF",
+    "flag": "🇹🇬",
+    "alphabet": "T"
+  },
+  {
+    "id": 176,
+    "country": "Tonga",
+    "capital": "Nuku'alofa",
+    "currency": "Tongan paʻanga",
+    "currencyCode": "TOP",
+    "flag": "🇹🇴",
+    "alphabet": "T"
+  },
+  {
+    "id": 177,
+    "country": "Trinidad and Tobago",
+    "capital": "Port of Spain",
+    "currency": "Trinidad and Tobago dollar",
+    "currencyCode": "TTD",
+    "flag": "🇹🇹",
+    "alphabet": "T"
+  },
+  {
+    "id": 178,
+    "country": "Tunisia",
+    "capital": "Tunis",
+    "currency": "Tunisian dinar",
+    "currencyCode": "TND",
+    "flag": "🇹🇳",
+    "alphabet": "T"
+  },
+  {
+    "id": 179,
+    "country": "Turkmenistan",
+    "capital": "Ashgabat",
+    "currency": "Turkmenistan manat",
+    "currencyCode": "TMT",
+    "flag": "🇹🇲",
+    "alphabet": "T"
+  },
+  {
+    "id": 180,
+    "country": "Tuvalu",
+    "capital": "Funafuti",
+    "currency": "Australian dollar",
+    "currencyCode": "AUD",
+    "flag": "🇹🇻",
+    "alphabet": "T"
+  },
+  {
+    "id": 181,
+    "country": "Türkiye",
+    "capital": "Ankara",
+    "currency": "Turkish lira",
+    "currencyCode": "TRY",
+    "flag": "🇹🇷",
+    "alphabet": "T"
+  },
+  {
+    "id": 182,
+    "country": "Uganda",
+    "capital": "Kampala",
+    "currency": "Ugandan shilling",
+    "currencyCode": "UGX",
+    "flag": "🇺🇬",
+    "alphabet": "U"
+  },
+  {
+    "id": 183,
+    "country": "Ukraine",
+    "capital": "Kyiv",
+    "currency": "Ukrainian hryvnia",
+    "currencyCode": "UAH",
+    "flag": "🇺🇦",
+    "alphabet": "U"
+  },
+  {
+    "id": 184,
+    "country": "United Arab Emirates",
+    "capital": "Abu Dhabi",
+    "currency": "United Arab Emirates dirham",
+    "currencyCode": "AED",
+    "flag": "🇦🇪",
+    "alphabet": "U"
+  },
+  {
+    "id": 185,
+    "country": "United Kingdom",
+    "capital": "London",
+    "currency": "British pound",
+    "currencyCode": "GBP",
+    "flag": "🇬🇧",
+    "alphabet": "U"
+  },
+  {
+    "id": 186,
+    "country": "United States",
+    "capital": "Washington D.C.",
+    "currency": "United States dollar",
+    "currencyCode": "USD",
+    "flag": "🇺🇸",
+    "alphabet": "U"
+  },
+  {
+    "id": 187,
+    "country": "Uruguay",
+    "capital": "Montevideo",
+    "currency": "Uruguayan peso",
+    "currencyCode": "UYU",
+    "flag": "🇺🇾",
+    "alphabet": "U"
+  },
+  {
+    "id": 188,
+    "country": "Uzbekistan",
+    "capital": "Tashkent",
+    "currency": "Uzbekistani soʻm",
+    "currencyCode": "UZS",
+    "flag": "🇺🇿",
+    "alphabet": "U"
+  },
+  {
+    "id": 189,
+    "country": "Vanuatu",
+    "capital": "Port Vila",
+    "currency": "Vanuatu vatu",
+    "currencyCode": "VUV",
+    "flag": "🇻🇺",
+    "alphabet": "V"
+  },
+  {
+    "id": 190,
+    "country": "Vatican City",
+    "capital": "Vatican City",
+    "currency": "Euro",
+    "currencyCode": "EUR",
+    "flag": "🇻🇦",
+    "alphabet": "V"
+  },
+  {
+    "id": 191,
+    "country": "Venezuela",
+    "capital": "Caracas",
+    "currency": "Venezuelan bolívar soberano",
+    "currencyCode": "VES",
+    "flag": "🇻🇪",
+    "alphabet": "V"
+  },
+  {
+    "id": 192,
+    "country": "Vietnam",
+    "capital": "Hanoi",
+    "currency": "Vietnamese đồng",
+    "currencyCode": "VND",
+    "flag": "🇻🇳",
+    "alphabet": "V"
+  },
+  {
+    "id": 193,
+    "country": "Yemen",
+    "capital": "Sana'a",
+    "currency": "Yemeni rial",
+    "currencyCode": "YER",
+    "flag": "🇾🇪",
+    "alphabet": "Y"
+  },
+  {
+    "id": 194,
+    "country": "Zambia",
+    "capital": "Lusaka",
+    "currency": "Zambian kwacha",
+    "currencyCode": "ZMW",
+    "flag": "🇿🇲",
+    "alphabet": "Z"
+  },
+  {
+    "id": 195,
+    "country": "Zimbabwe",
+    "capital": "Harare",
+    "currency": "Botswana pula",
+    "currencyCode": "BWP",
+    "flag": "🇿🇼",
+    "alphabet": "Z"
+  }
+]
